@@ -1,8 +1,8 @@
 # Welcome to the Astronomia wiki!
 
 ## Obserwacje gwiazd zmiennych
-* T CVn
-* RU Vir
+* [[T CVn]] - kiedy: maj
+* RU Vir - maj
 
 
 
