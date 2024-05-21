@@ -15,7 +15,7 @@
 * [[VV Ser]] - 18h 28m 47s +0° 08' 39" Ser UXOR 11.5 V 13.6 V
 * [[DD Ser]] - 18h 41m 13s -1° 58' 05" Ser INA 10.1 p 12.5 p
 
-**LL Lyr**
+**RR Lyr**
 * [[UY Boo]] - 13h 58m 46s +12° 57' 06" Boo RRAB/BL 10.486 V 11.28 V 0.650902d
 * [[SW Boo]] - 14h 27m 34s +36° 02' 44" Boo RRAB    11.76  V 12.88 V 0.5135281d
 * [[RS Boo]] - 14h 33m 33s +31° 45' 16" Boo RRAB    9.69   V 10.84 V 0.37733896d
