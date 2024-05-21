@@ -7,7 +7,7 @@
 
 ***
 
-### wiosna
+## wiosna
 * [[Melotte 111]] - pole standardowe, wyznaczanie współczynników transformacji.
 
 **LPV**
@@ -29,6 +29,6 @@
 
 ***
 
-### lato
+## lato
 
 
