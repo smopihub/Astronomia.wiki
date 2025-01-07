@@ -6,6 +6,9 @@
 
 
 ***
+## zima
+**LPV**
+* [[R Leo]] - 09h 47m 33s +11° 25' 44'' M 4.4 V 11.0 V 
 
 ## wiosna
 * [[Melotte 111]] - pole standardowe, wyznaczanie współczynników transformacji.
