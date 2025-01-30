@@ -13,6 +13,9 @@
 ## wiosna
 * [[Melotte 111]] - pole standardowe, wyznaczanie współczynników transformacji.
 
+** Kampania obserwacyjna: **
+* [[AD Leo]] - https://apps.aavso.org/v2/campaigns/880
+
 **LPV**
 * [[T CVn]] - 12h 30m 12s +31° 30' 11" SRA 8.9 V 11.7 V
 * [[R CVn]] - 13h 48m 57s +39° 32' 33" M   6.5 V 12.9 V
@@ -33,5 +36,7 @@
 ***
 
 ## lato
-* [[HM Sge]] - kampania obserwacyjna: https://apps.aavso.org/v2/campaigns/881
+** Kampania obserwacyjna: **
+* [[AD Leo]] - https://apps.aavso.org/v2/campaigns/880
+* [[HM Sge]] - https://apps.aavso.org/v2/campaigns/881
 
