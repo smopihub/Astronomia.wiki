@@ -33,5 +33,5 @@
 ***
 
 ## lato
-
+* [[HM Sge]] - kampania obserwacyjna: https://apps.aavso.org/v2/campaigns/881
 
