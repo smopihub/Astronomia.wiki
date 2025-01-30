@@ -13,7 +13,7 @@
 ## wiosna
 * [[Melotte 111]] - pole standardowe, wyznaczanie współczynników transformacji.
 
-** Kampania obserwacyjna: **
+**Kampania obserwacyjna:**
 * [[AD Leo]] - https://apps.aavso.org/v2/campaigns/880
 
 **LPV**
@@ -36,7 +36,7 @@
 ***
 
 ## lato
-** Kampania obserwacyjna: **
+**Kampania obserwacyjna:**
 * [[AD Leo]] - https://apps.aavso.org/v2/campaigns/880
 * [[HM Sge]] - https://apps.aavso.org/v2/campaigns/881
 
